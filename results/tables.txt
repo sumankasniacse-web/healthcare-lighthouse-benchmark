@@ -1,0 +1,83 @@
+N valid: desktop=97, mobile=83, mobile Performance=65
+
+Table 5/6  (N, min, Q1, median, Q3, max, mean, SD)
+Performance    Desktop  N= 97 min=32 Q1=60.00 med=66.00 Q3=79.00 max=99 mean=67.84 SD=14.56
+Performance    Mobile   N= 65 min=9 Q1=38.00 med=52.00 Q3=60.00 max=98 mean=51.82 SD=17.62
+Accessibility  Desktop  N= 97 min=61 Q1=80.00 med=88.00 Q3=95.00 max=100 mean=86.65 SD=10.69
+Accessibility  Mobile   N= 83 min=61 Q1=83.00 med=92.00 Q3=96.00 max=100 mean=88.61 SD=9.68
+Best Practices Desktop  N= 97 min=46 Q1=54.00 med=69.00 Q3=77.00 max=100 mean=67.40 SD=17.47
+Best Practices Mobile   N= 83 min=46 Q1=54.00 med=73.00 Q3=92.00 max=100 mean=71.28 SD=17.83
+SEO            Desktop  N= 97 min=61 Q1=85.00 med=92.00 Q3=100.00 max=100 mean=91.87 SD=8.74
+SEO            Mobile   N= 83 min=69 Q1=85.00 med=92.00 Q3=100.00 max=100 mean=92.07 SD=8.47
+
+Table 7/8  desktop vs mobile (paired websites)
+Performance     N=64 Shapiro p=0.6966 paired t t=8.94 p=0.0000 d=1.12 Holm p=0.000
+Accessibility   N=82 Shapiro p=0.0001 Wilcoxon W=661.0 p=0.3600 RBC(desktop-mobile)=-0.142 Holm p=0.434
+Best Practices  N=82 Shapiro p=0.0000 Wilcoxon W=183.5 p=0.0474 RBC(desktop-mobile)=-0.383 Holm p=0.142
+SEO             N=82 Shapiro p=0.0000 Wilcoxon W=72.5 p=0.2168 RBC(desktop-mobile)=0.310 Holm p=0.434
+
+Pearson r (desktop):
+[[1.   0.09 0.24 0.15]
+ [0.09 1.   0.24 0.3 ]
+ [0.24 0.24 1.   0.07]
+ [0.15 0.3  0.07 1.  ]]
+
+Pearson r (mobile):
+[[ 1.    0.19  0.35  0.23]
+ [ 0.19  1.    0.18  0.24]
+ [ 0.35  0.18  1.   -0.11]
+ [ 0.23  0.24 -0.11  1.  ]]
+
+Table 9  top-10 desktop
+Perf 99 health.clevelandclinic.org    Acce 100 nhs.uk                        Best 100 nhs.uk                        SEO 100 hesaplama.net               
+Perf 99 drugs.com                     Acce 100 cms.gov                       Best 100 medlineplus.gov               SEO 100 health.clevelandclinic.org  
+Perf 98 radiopaedia.org               Acce 100 hhs.gov                       Best 100 cvs.com                       SEO 100 prodoctorov.ru              
+Perf 94 prodoctorov.ru                Acce 100 hopkinsmedicine.org           Best 100 cdc.gov                       SEO 100 nhs.uk                      
+Perf 93 cvs.com                       Acce 100 who.int                       Best 100 dynasplint.com                SEO 100 drugs.com                   
+Perf 93 pharmeasy.in                  Acce 100 mayoclinic.org                Best 100 uptodate.com                  SEO 100 probolezny.ru               
+Perf 92 probolezny.ru                 Acce 99 menshealth.com                Best 96 hesaplama.net                 SEO 100 cliniko.com                 
+Perf 91 doxy.me                       Acce 99 medicalnewstoday.com          Best 96 prodoctorov.ru                SEO 100 doxy.me                     
+Perf 88 hesaplama.net                 Acce 99 prevention.com                Best 96 probolezny.ru                 SEO 100 msdmanuals.com              
+Perf 88 medlineplus.gov               Acce 99 healthline.com                Best 96 doxy.me                       SEO 100 megapteka.ru                
+
+Table 10  top-10 mobile
+Perf 98 doxy.me                       Acce 100 shop-apotheke.com             Best 100 shop-apotheke.com             SEO 100 shop-apotheke.com           
+Perf 95 cvs.com                       Acce 100 medicare.gov                  Best 100 cvs.com                       SEO 100 hesaplama.net               
+Perf 93 hesaplama.net                 Acce 100 practicefusion.com            Best 100 cdc.gov                       SEO 100 doxy.me                     
+Perf 93 drugs.com                     Acce 100 mayoclinic.org                Best 100 uptodate.com                  SEO 100 drugs.com                   
+Perf 80 health.clevelandclinic.org    Acce 100 hopkinsmedicine.org           Best 96 hesaplama.net                 SEO 100 health.clevelandclinic.org  
+Perf 76 verywellhealth.com            Acce 100 cms.gov                       Best 96 doxy.me                       SEO 100 aarp.org                    
+Perf 76 vidal.ru                      Acce 100 aamc.org                      Best 96 healthline.com                SEO 100 cliniko.com                 
+Perf 72 pharmeasy.in                  Acce 100 hhs.gov                       Best 96 apollopharmacy.in             SEO 100 amboss.com                  
+Perf 66 webteb.com                    Acce 99 aarp.org                      Best 96 medlineplus.gov               SEO 100 suckhoedoisong.vn           
+Perf 65 myfitnesspal.com              Acce 99 anthem.com                    Best 96 dynasplint.com                SEO 100 dynasplint.com              
+
+Table 11/12  16 websites in top 10 on both platforms
+doxy.me                      desktop=Performance,Best Practices,SEO | mobile=Performance,Best Practices,SEO | total=6
+hesaplama.net                desktop=Performance,Best Practices,SEO | mobile=Performance,Best Practices,SEO | total=6
+cvs.com                      desktop=Performance,Best Practices | mobile=Performance,Best Practices | total=4
+drugs.com                    desktop=Performance,SEO | mobile=Performance,SEO | total=4
+health.clevelandclinic.org   desktop=Performance,SEO | mobile=Performance,SEO | total=4
+dynasplint.com               desktop=Best Practices | mobile=Best Practices,SEO | total=3
+medlineplus.gov              desktop=Performance,Best Practices | mobile=Best Practices | total=3
+cdc.gov                      desktop=Best Practices | mobile=Best Practices | total=2
+cliniko.com                  desktop=SEO | mobile=SEO | total=2
+cms.gov                      desktop=Accessibility | mobile=Accessibility | total=2
+healthline.com               desktop=Accessibility | mobile=Best Practices | total=2
+hhs.gov                      desktop=Accessibility | mobile=Accessibility | total=2
+hopkinsmedicine.org          desktop=Accessibility | mobile=Accessibility | total=2
+mayoclinic.org               desktop=Accessibility | mobile=Accessibility | total=2
+pharmeasy.in                 desktop=Performance | mobile=Performance | total=2
+uptodate.com                 desktop=Best Practices | mobile=Best Practices | total=2
+
+Table 13
+Equal-weight OQI    desktop Excellent=11 Good=28 Average=44 Needs Improvement=14
+Equal-weight OQI    mobile  Excellent=6 Good=32 Average=26 Needs Improvement=19
+Fuzzy-weighted OQI  desktop Excellent=10 Good=37 Average=42 Needs Improvement=8
+Fuzzy-weighted OQI  mobile  Excellent=6 Good=33 Average=27 Needs Improvement=17
+Spearman rho OQI vs FOQI (desktop) = 0.985; Kendall tau = 0.908
+Table 14 desktop (N=97): top 1.hesaplama.net 0.9566, 2.health.clevelandclinic.org 0.9470, 3.prodoctorov.ru 0.9453, 4.nhs.uk 0.9405, 5.drugs.com 0.9399, 6.probolezny.ru 0.9371, 7.medlineplus.gov 0.9341, 8.cliniko.com 0.9331, 9.doxy.me 0.9215, 10.msdmanuals.com 0.9180
+                bottom 88.doctoralia.com.br 0.7042, 89.lww.com 0.7042, 90.nhathuoclongchau.com.vn 0.6878, 91.medscape.com 0.6877, 92.alodokter.com 0.6848, 93.athenahealth.com 0.6675, 94.my-personaltrainer.it 0.6651, 95.questdiagnostics.com 0.6544, 96.atitesting.com 0.6378, 97.invitro.ru 0.6275
+Spearman rho OQI vs FOQI (mobile) = 0.976; Kendall tau = 0.882
+Table 14 mobile (N=83): top 1.shop-apotheke.com 1.0000, 2.hesaplama.net 0.9690, 3.doxy.me 0.9389, 4.drugs.com 0.9250, 5.healthline.com 0.9041, 6.womenshealthmag.com 0.9014, 7.cvs.com 0.8994, 8.health.clevelandclinic.org 0.8928, 9.apollopharmacy.in 0.8816, 10.aarp.org 0.8780
+                bottom 74.znanylekarz.pl 0.6596, 75.simplepractice.com 0.6558, 76.doctoralia.com.br 0.6497, 77.blocksite.co 0.6474, 78.doctoralia.com.mx 0.6446, 79.athenahealth.com 0.6429, 80.webmd.com 0.6427, 81.medscape.com 0.6412, 82.atitesting.com 0.6390, 83.uworld.com 0.5857

@@ -1,0 +1,225 @@
+website,platform,performance,accessibility,best_practices,seo,included,note
+nih.gov,desktop,70,96,96,92,Yes,
+cvs.com,desktop,93,92,100,75,Yes,
+clevelandclinic.org,desktop,54,84,77,85,Yes,
+aarp.org,desktop,38,99,54,100,Yes,
+mayoclinic.org,desktop,65,100,58,92,Yes,
+walgreens.com,desktop,65,97,50,92,Yes,
+athenahealth.com,desktop,51,80,50,77,Yes,
+doctolib.fr,desktop,95,67,96,75,No,Excluded: HTTP 403 (blocked page)
+healthline.com,desktop,75,99,73,92,Yes,
+iherb.com,desktop,43,90,54,85,Yes,
+janeapp.com,desktop,72,83,54,83,Yes,
+webmd.com,desktop,70,76,50,85,Yes,
+cdc.gov,desktop,72,95,100,85,Yes,
+apteka.ru,desktop,73,72,96,92,Yes,
+psychologytoday.com,desktop,74,82,73,92,Yes,
+nhs.uk,desktop,76,100,100,100,Yes,
+health.mail.ru,desktop,60,87,54,100,Yes,
+1mg.com,desktop,83,84,46,61,Yes,
+medicalnewstoday.com,desktop,68,99,73,100,Yes,
+drugs.com,desktop,99,97,73,100,Yes,
+goodrx.com,desktop,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+msdmanuals.com,desktop,79,93,96,100,Yes,
+medlineplus.gov,desktop,88,95,100,92,Yes,
+verywellhealth.com,desktop,70,97,54,100,Yes,
+prodoctorov.ru,desktop,94,90,96,100,Yes,
+uteka.ru,desktop,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+tabletki.ua,desktop,100,83,96,40,No,Excluded: HTTP 403 (blocked page)
+abczdrowie.pl,desktop,66,80,73,100,Yes,
+chemistwarehouse.com.au,desktop,79,89,77,92,Yes,
+doctolib.de,desktop,95,67,73,75,No,Excluded: HTTP 403 (blocked page)
+simplepractice.com,desktop,79,93,50,92,Yes,
+uworld.com,desktop,80,71,54,77,Yes,
+medicare.gov,desktop,43,97,46,92,Yes,
+questdiagnostics.com,desktop,32,84,73,69,Yes,
+availity.com,desktop,42,94,54,85,Yes,
+who.int,desktop,60,100,73,92,Yes,
+lww.com,desktop,40,86,54,92,Yes,
+imss.gob.mx,desktop,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+aamc.org,desktop,61,95,54,100,Yes,
+labcorp.com,desktop,48,88,96,92,Yes,
+atitesting.com,desktop,56,71,54,69,Yes,
+amboss.com,desktop,58,93,54,100,Yes,
+blocksite.co,desktop,59,76,50,92,Yes,
+uptodate.com,desktop,41,74,100,85,Yes,
+myfitnesspal.com,desktop,59,91,50,100,Yes,
+pointclickcare.com,desktop,81,92,54,100,Yes,
+doxy.me,desktop,91,85,96,100,Yes,
+anthem.com,desktop,39,99,54,92,Yes,
+dmed.kz,desktop,,,,,No,Audit failed: NO_FCP
+therapynotes.com,desktop,99,76,73,92,No,Excluded: HTTP 403 (blocked page)
+fda.gov,desktop,60,96,96,92,Yes,
+w12app.com.br,desktop,,,,,No,Audit failed: CHROME_INTERSTITIAL_ERROR
+thermofisher.com,desktop,62,75,73,77,Yes,
+totalpass.com,desktop,,,,,No,Audit failed: INSECURE_DOCUMENT_REQUEST
+radiopaedia.org,desktop,98,76,54,77,Yes,
+selcukecza.com.tr,desktop,69,66,92,83,Yes,
+m3.com,desktop,68,74,54,92,Yes,
+bmj.com,desktop,83,93,54,100,Yes,
+cms.gov,desktop,82,100,77,85,Yes,
+practicefusion.com,desktop,61,97,92,85,Yes,
+jamanetwork.com,desktop,69,83,54,77,Yes,
+uhcprovider.com,desktop,56,95,69,92,Yes,
+cliniko.com,desktop,84,96,92,100,Yes,
+hhs.gov,desktop,61,100,96,85,Yes,
+hopkinsmedicine.org,desktop,59,100,77,92,Yes,
+medscape.com,desktop,63,71,50,85,Yes,
+advancedmd.com,desktop,75,88,54,92,Yes,
+mckesson.com,desktop,61,95,77,85,Yes,
+dynasplint.com,desktop,65,88,100,100,Yes,
+zocdoc.com,desktop,66,95,54,100,Yes,
+sprosivracha.com,desktop,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+alodokter.com,desktop,66,70,46,85,Yes,
+nhathuoclongchau.com.vn,desktop,60,68,50,92,Yes,
+vidal.ru,desktop,58,69,69,92,Yes,
+medonet.pl,desktop,75,87,50,92,Yes,
+menshealth.com,desktop,83,99,54,100,Yes,
+altibbi.com,desktop,65,86,54,100,Yes,
+halodoc.com,desktop,87,88,73,92,Yes,
+vinmec.com,desktop,47,86,54,100,Yes,
+rxinform.org,desktop,57,87,73,85,Yes,
+apollopharmacy.in,desktop,74,89,50,92,Yes,
+womenshealthmag.com,desktop,83,95,50,100,Yes,
+my-personaltrainer.it,desktop,62,67,46,85,Yes,
+health.clevelandclinic.org,desktop,99,97,77,100,Yes,
+suckhoedoisong.vn,desktop,63,88,50,100,Yes,
+pleinevie.fr,desktop,66,84,54,92,Yes,
+shop-apotheke.com,desktop,62,97,77,100,Yes,
+memorial.com.tr,desktop,58,88,69,92,Yes,
+doctu.ru,desktop,66,95,77,100,Yes,
+memed.com.br,desktop,70,80,50,91,Yes,
+practo.com,desktop,86,75,73,100,Yes,
+znanylekarz.pl,desktop,69,61,69,92,Yes,
+drogasil.com.br,desktop,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+invitro.ru,desktop,52,67,50,77,Yes,
+eapteka.ru,desktop,55,76,50,100,Yes,
+drogaraia.com.br,desktop,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+babyblog.ru,desktop,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+webteb.com,desktop,66,90,69,100,Yes,
+rynekzdrowia.pl,desktop,63,86,73,92,Yes,
+rlsnet.ru,desktop,61,85,73,100,Yes,
+fahorro.com,desktop,56,83,50,100,Yes,
+doctoralia.com.br,desktop,65,61,54,100,Yes,
+pharmeasy.in,desktop,93,85,54,85,Yes,
+miodottore.it,desktop,75,65,73,100,Yes,
+doz.pl,desktop,,,,,No,Audit failed: NO_FCP
+prevention.com,desktop,81,99,54,100,Yes,
+doctoralia.com.mx,desktop,71,61,54,100,Yes,
+superdrug.com,desktop,77,83,77,75,Yes,
+hesaplama.net,desktop,88,98,96,100,Yes,
+babycenter.com,desktop,60,95,73,100,Yes,
+megapteka.ru,desktop,81,93,69,100,Yes,
+probolezny.ru,desktop,92,89,96,100,Yes,
+nih.gov,mobile,59,93,96,92,Yes,
+cvs.com,mobile,95,92,100,75,Yes,
+clevelandclinic.org,mobile,,82,77,92,Yes,Performance NA: trace recording failed
+aarp.org,mobile,,99,50,100,Yes,Performance NA: page took too long to load
+mayoclinic.org,mobile,45,100,77,100,Yes,
+walgreens.com,mobile,38,95,46,92,Yes,
+athenahealth.com,mobile,27,74,92,69,Yes,
+doctolib.fr,mobile,,,,,No,Audit failed: CHROME_INTERSTITIAL_ERROR
+healthline.com,mobile,,93,96,83,Yes,Performance NA: NO_FCP
+iherb.com,mobile,32,84,54,100,Yes,
+janeapp.com,mobile,,,,,No,Audit failed: NO_FCP
+webmd.com,mobile,42,71,54,85,Yes,
+cdc.gov,mobile,59,91,100,85,Yes,
+apteka.ru,mobile,51,90,92,85,Yes,
+psychologytoday.com,mobile,55,82,73,92,Yes,
+nhs.uk,mobile,,,,,No,Audit failed: NO_FCP
+health.mail.ru,mobile,55,80,77,92,Yes,
+1mg.com,mobile,40,96,54,100,Yes,
+medicalnewstoday.com,mobile,63,94,54,100,Yes,
+drugs.com,mobile,93,97,73,100,Yes,
+goodrx.com,mobile,31,87,73,85,Yes,
+msdmanuals.com,mobile,48,92,96,100,Yes,
+medlineplus.gov,mobile,62,95,96,92,Yes,
+verywellhealth.com,mobile,76,97,54,100,Yes,
+prodoctorov.ru,mobile,64,85,92,100,Yes,
+uteka.ru,mobile,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+tabletki.ua,mobile,,83,96,40,No,Excluded: HTTP 403 (blocked page)
+abczdrowie.pl,mobile,,,,,No,Audit failed: NO_FCP
+chemistwarehouse.com.au,mobile,,89,77,92,Yes,Performance NA: page took too long to load
+doctolib.de,mobile,,67,69,75,No,Excluded: HTTP 403 (blocked page)
+simplepractice.com,mobile,35,84,50,83,Yes,
+uworld.com,mobile,27,71,54,77,Yes,
+medicare.gov,mobile,,100,50,92,Yes,Performance NA: page took too long to load
+questdiagnostics.com,mobile,,92,92,69,Yes,Performance NA: trace recording failed
+availity.com,mobile,31,94,54,85,Yes,
+who.int,mobile,32,96,73,92,Yes,
+lww.com,mobile,,89,77,92,Yes,Performance NA: NO_LCP
+imss.gob.mx,mobile,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+aamc.org,mobile,48,100,54,100,Yes,
+labcorp.com,mobile,55,97,96,92,Yes,
+atitesting.com,mobile,42,82,54,69,Yes,
+amboss.com,mobile,,95,54,100,Yes,Performance NA: page took too long to load
+blocksite.co,mobile,36,76,46,92,Yes,
+uptodate.com,mobile,31,92,100,92,Yes,
+myfitnesspal.com,mobile,65,91,50,100,Yes,
+pointclickcare.com,mobile,46,92,54,100,Yes,
+doxy.me,mobile,98,85,96,100,Yes,
+anthem.com,mobile,9,99,54,92,Yes,
+dmed.kz,mobile,,,,,No,Audit failed: NO_FCP
+therapynotes.com,mobile,,69,73,92,No,Excluded: HTTP 403 (blocked page)
+fda.gov,mobile,56,96,96,92,Yes,
+w12app.com.br,mobile,,,,,No,Audit failed: CHROME_INTERSTITIAL_ERROR
+thermofisher.com,mobile,,,,,No,Audit failed: NO_FCP
+totalpass.com,mobile,,,,,No,Audit failed: INSECURE_DOCUMENT_REQUEST
+radiopaedia.org,mobile,,,,,No,Audit failed: no output file
+selcukecza.com.tr,mobile,,,,,No,Audit failed: NO_FCP
+m3.com,mobile,,83,54,92,Yes,Performance NA: page took too long to load
+bmj.com,mobile,51,95,73,92,Yes,
+cms.gov,mobile,52,100,73,85,Yes,
+practicefusion.com,mobile,60,100,92,85,Yes,
+jamanetwork.com,mobile,53,86,54,77,Yes,
+uhcprovider.com,mobile,45,92,69,92,Yes,
+cliniko.com,mobile,60,96,92,100,Yes,
+hhs.gov,mobile,37,100,73,85,Yes,
+hopkinsmedicine.org,mobile,47,100,73,92,Yes,
+medscape.com,mobile,,62,50,77,Yes,Performance NA: page took too long to load
+advancedmd.com,mobile,57,92,54,92,Yes,
+mckesson.com,mobile,55,95,77,77,Yes,
+dynasplint.com,mobile,62,88,96,100,Yes,
+zocdoc.com,mobile,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+sprosivracha.com,mobile,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+alodokter.com,mobile,,,,,No,Audit failed: no output file
+nhathuoclongchau.com.vn,mobile,,,,,No,Audit failed: NO_FCP
+vidal.ru,mobile,76,79,69,100,Yes,
+medonet.pl,mobile,60,91,50,92,Yes,
+menshealth.com,mobile,37,98,54,100,Yes,
+altibbi.com,mobile,,90,50,100,Yes,Performance NA: page took too long to load
+halodoc.com,mobile,37,92,96,92,Yes,
+vinmec.com,mobile,54,92,50,100,Yes,
+rxinform.org,mobile,,,,,No,Audit failed: NO_FCP
+apollopharmacy.in,mobile,,81,96,92,Yes,Performance NA: page took too long to load
+womenshealthmag.com,mobile,,98,73,92,Yes,Performance NA: page took too long to load
+my-personaltrainer.it,mobile,64,66,77,92,Yes,
+health.clevelandclinic.org,mobile,80,97,73,100,Yes,
+suckhoedoisong.vn,mobile,,83,73,100,Yes,Performance NA: page took too long to load
+pleinevie.fr,mobile,,81,50,92,Yes,Performance NA: page took too long to load
+shop-apotheke.com,mobile,,100,100,100,Yes,Performance NA: page took too long to load
+memorial.com.tr,mobile,,,,,No,Audit failed: NO_FCP
+doctu.ru,mobile,56,95,77,100,Yes,
+memed.com.br,mobile,,,,,No,Audit failed: NO_FCP
+practo.com,mobile,39,73,73,92,Yes,
+znanylekarz.pl,mobile,46,65,69,85,Yes,
+drogasil.com.br,mobile,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+invitro.ru,mobile,,,,,No,Audit failed: NO_FCP
+eapteka.ru,mobile,27,80,50,100,Yes,
+drogaraia.com.br,mobile,,,,,No,Audit failed: NO_FCP
+babyblog.ru,mobile,,,,,No,Audit failed: ERRORED_DOCUMENT_REQUEST
+webteb.com,mobile,66,93,69,100,Yes,
+rynekzdrowia.pl,mobile,62,81,92,85,Yes,
+rlsnet.ru,mobile,,89,73,92,Yes,Performance NA: page took too long to load
+fahorro.com,mobile,,91,50,100,Yes,Performance NA: page took too long to load
+doctoralia.com.br,mobile,43,61,54,100,Yes,
+pharmeasy.in,mobile,72,84,50,85,Yes,
+miodottore.it,mobile,,,,,No,Audit failed: no output file
+doz.pl,mobile,,,,,No,Audit failed: NO_FCP
+prevention.com,mobile,,,,,No,Audit failed: no output file
+doctoralia.com.mx,mobile,37,64,54,100,Yes,
+superdrug.com,mobile,42,83,73,75,Yes,
+hesaplama.net,mobile,93,98,96,100,Yes,
+babycenter.com,mobile,36,89,73,100,Yes,
+megapteka.ru,mobile,60,96,69,100,Yes,
+probolezny.ru,mobile,56,87,96,100,Yes,

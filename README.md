@@ -15,7 +15,7 @@ Code and data for: *A Reproducible Framework for Multi-Dimensional Quality Asses
 ## Environment used for the original audits
 - Lighthouse 13.0.1, Chrome 144, macOS (MacBook), Node.js v24.13.0
 - Desktop: 22 Jan 2026, --preset=desktop (1350 × 940 viewport, simulated throttling RTT 40 ms / 10 Mbps, - no CPU slowdown)
-- Mobile: 23 Jan 2026, --preset=perf (Moto G Power 2022 emulation, 4× CPU slowdown, DevTools throttling RTT 150 ms / 1.6 Mbps)
+- Mobile: 23 Jan 2026, --preset=perf (Moto G Power 2022 emulation, 4× CPU slowdown, DevTools throttling 562.5 ms request latency, ~1.47 Mbps download)
 - One run per website and platform
 - Python 3 with the packages in `requirements.txt`
 

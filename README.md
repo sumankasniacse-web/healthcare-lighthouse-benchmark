@@ -43,4 +43,4 @@ Keep the Chrome window in the foreground and do not use headless mode: some site
 FOQI weights (Performance 0.248, Accessibility 0.327, Best Practices 0.177, SEO 0.248) come from a 15-expert linguistic assessment aggregated with the Tsabadze method (paper, Table 4).
 
 ## Citation and licence
-Cite the paper above and the archived release (DOI: <ADD ZENODO DOI>). Code: MIT licence. Data: CC BY 4.0.
+Cite the paper above and the archived release (DOI: <10.5281/zenodo.23458632 >). Code: MIT licence. Data: CC BY 4.0.

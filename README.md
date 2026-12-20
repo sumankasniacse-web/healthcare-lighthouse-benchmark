@@ -7,7 +7,7 @@ Code and data for: *A Reproducible Framework for Multi-Dimensional Quality Asses
 |---|---|
 | `data/urls.txt` | The 112 audited URLs (SimilarWeb ranking, 28-29 Dec 2025: top 75 desktop + top 75 mobile, duplicates removed) |
 | `data/scores_all.csv` | One row per website x platform (224 rows): four Lighthouse scores, `included` (Yes/No) and `note` (failure reason or exclusion reason) |
-| `data/raw_json/` | Raw Lighthouse JSON reports (add from Zenodo archive; see below) |
+| `data/raw_json/` | Raw Lighthouse JSON reports (10.5281/zenodo.23458632 ) |
 | `scripts/run_audit_mobile.sh`, `scripts/run_audit_desktop.sh` | Commands used to collect the audits |
 | `scripts/analysis.py` | Reproduces every table value and Figures 2-5 from `scores_all.csv` |
 | `results/` | Output of `analysis.py` (`tables.txt` and figure PNGs) |
